@@ -1,8 +1,8 @@
 ![Alex's Studio — Alex sketching by an open window at sunset](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@0c51e172c0af6767114649f6bc1f0643f9fec5c6/alex-studio-v1.jpg)
 
-I’m **Alex**, a designer turned AI product manager and independent developer. I build tools for writers, presenters and video editors.
+**I build tools that leave room for the unexpected.**
 
-I’m interested in what happens when someone changes their mind mid-task. Can a writer try a different ending without losing a draft? Can a presenter take a question without losing their place?
+I believe AI should adapt to the way people think, create, and change their minds. My goal is to give people the freedom to explore while keeping them in control.
 
 ## Featured projects
 
