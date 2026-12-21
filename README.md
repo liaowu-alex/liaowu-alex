@@ -34,12 +34,12 @@ I believe AI should adapt to the way people think, create, and change their mind
 ![Claude Code](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/claude-code.svg)
 ![Codex](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/codex.svg)
 ![ComfyUI](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/comfyui.svg)
-![Figma](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/figma.svg)
 ![Python](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/python.svg)
 ![FastAPI](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/fastapi.svg)
+![Docker](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/docker.svg)
+![Figma](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/figma.svg)
 ![TypeScript](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/typescript.svg)
 ![React](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/react.svg)
-![Docker](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/docker.svg)
 ![Cloudflare](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/cloudflare.svg)
 
 ## ComfyUI tools
