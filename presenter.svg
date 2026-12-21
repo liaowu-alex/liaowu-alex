@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="528" height="248" viewBox="0 0 528 248" role="img" aria-labelledby="title desc">
-<title id="title">IP Presenter</title>
+<title id="title">Pausewick</title>
 <desc id="desc">A bookmark in a voice waveform.</desc>
 <rect x="0" y="0" width="528" height="248" rx="12" fill="#183a6d" stroke="none" stroke-width="1" />
 <text x="29" y="42" font-size="15" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#b1d0ff" text-anchor="start" >02   /   LIVE Q&amp;A</text>
-<text x="26" y="126" font-size="43" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1.5" fill="#f3f9ff" text-anchor="start" >IP Presenter</text>
+<text x="26" y="126" font-size="43" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1.5" fill="#f3f9ff" text-anchor="start" >Pausewick</text>
 <text x="30" y="169" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#d6eafa" text-anchor="start" >Pause for questions.</text>
 <text x="30" y="198" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#d6eafa" text-anchor="start" >Resume on cue.</text>
 <rect x="297.0" y="111.9" width="4.3" height="22.3" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />

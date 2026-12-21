@@ -6,9 +6,9 @@ I’m interested in what happens when someone changes their mind mid-task. Can a
 
 ## Featured projects
 
-| [![Talewick, a letter and a postmark](./talewick.svg)](https://github.com/liaowu-alex/talewick-community) | [![IP Presenter, an audio waveform and a bookmark](./presenter.svg)](https://github.com/liaowu-alex/ip-presenter) |
+| [![Fictionwick, a letter and a postmark](./talewick.svg)](https://github.com/liaowu-alex/talewick-community) | [![Pausewick, an audio waveform and a bookmark](./presenter.svg)](https://github.com/liaowu-alex/ip-presenter) |
 | :--- | :--- |
-| **[Talewick](https://github.com/liaowu-alex/talewick-community)** · Fiction writing | **[IP Presenter](https://github.com/liaowu-alex/ip-presenter)** · Live Q&A |
+| **[Fictionwick](https://github.com/liaowu-alex/talewick-community)** · Fiction writing | **[Pausewick](https://github.com/liaowu-alex/ip-presenter)** · Live Q&A |
 | Write a short story in Chinese. Select a passage, ask for a rewrite and compare both versions before keeping a change. | Let an avatar pause for a question, zoom in on a chart and pick up at the interrupted sentence. |
 | [Try a revision →](https://github.com/liaowu-alex/talewick-community#try-a-revision) | [Try the local demo →](https://github.com/liaowu-alex/ip-presenter#try-an-interruption) |
 
