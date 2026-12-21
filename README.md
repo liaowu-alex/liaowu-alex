@@ -1,4 +1,4 @@
-![Alex | AI products and creative tools](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@92689e5dc636bf2616988d0c1488085a9a571e0e/cover.svg)
+![Alex's Studio — Alex sketching by an open window at sunset](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@0c51e172c0af6767114649f6bc1f0643f9fec5c6/alex-studio-v1.jpg)
 
 I’m **Alex**, a designer turned AI product manager and independent developer. I build tools for writers, presenters and video editors.
 
@@ -8,12 +8,8 @@ I’m interested in what happens when someone changes their mind mid-task. Can a
 
 <table>
   <tr>
-    <th width="50%"><a href="https://github.com/liaowu-alex/talewick-community"><img src="https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@92689e5dc636bf2616988d0c1488085a9a571e0e/talewick.svg" alt="Fictionwick, a letter and a postmark"></a></th>
-    <th width="50%"><a href="https://github.com/liaowu-alex/ip-presenter"><img src="https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@92689e5dc636bf2616988d0c1488085a9a571e0e/presenter.svg" alt="Pausewick, an audio waveform and a bookmark"></a></th>
-  </tr>
-  <tr>
-    <td><strong><a href="https://github.com/liaowu-alex/talewick-community">Fictionwick</a></strong> · Fiction writing</td>
-    <td><strong><a href="https://github.com/liaowu-alex/ip-presenter">Pausewick</a></strong> · Live Q&amp;A</td>
+    <td width="50%"><strong><a href="https://github.com/liaowu-alex/talewick-community">Fictionwick</a></strong> · Fiction writing</td>
+    <td width="50%"><strong><a href="https://github.com/liaowu-alex/ip-presenter">Pausewick</a></strong> · Live Q&amp;A</td>
   </tr>
   <tr>
     <td>Write a short story in Chinese. Select a passage, ask for a rewrite and compare both versions before keeping a change.</td>
