@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="248" viewBox="0 0 528 248" role="img" aria-labelledby="title desc">
+<title id="title">Talewick</title>
+<desc id="desc">A sealed letter with a postmark.</desc>
+<rect x="0" y="0" width="528" height="248" rx="12" fill="#f5d7b1" stroke="none" stroke-width="1" />
+<text x="29" y="42" font-size="15" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#70472d" text-anchor="start" >01   /   FICTION</text>
+<text x="27" y="126" font-size="50" font-family="Georgia, Times New Roman, serif" font-weight="700" letter-spacing="-2" fill="#39281e" text-anchor="start" >Talewick</text>
+<text x="30" y="169" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#61361f" text-anchor="start" >Draft and revise</text>
+<text x="30" y="198" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#61361f" text-anchor="start" >a short story.</text>
+<g transform="translate(295 76) rotate(-12 90 60)">
+<rect x="13" y="-18" width="171" height="115" rx="5" fill="#e28355" stroke="#39281e" stroke-width="2" />
+<rect x="0" y="0" width="180" height="116" rx="6" fill="#fff3d5" stroke="#39281e" stroke-width="2" />
+<path d="M4 112L73 55 M107 55L176 112" fill="none" stroke="#39281e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1 4L81 72Q90 79 99 72L179 4" fill="#fff3d5" stroke="#39281e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="90" cy="73" r="13" fill="#39281e"/>
+<path d="M85 74L89 77L96 68" fill="none" stroke="#fff3d5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(448 65) rotate(12)">
+<circle cx="0" cy="0" r="37" fill="#fc9c65"/>
+<circle r="32" fill="none" stroke="#492615" stroke-width="1.8"/><circle r="25" fill="none" stroke="#492615" stroke-dasharray="2 3" stroke-width="1.8"/><path d="M-12 0H12 M0 -12V12 M-8 -8L8 8 M8 -8L-8 8" fill="none" stroke="#492615" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M379 209q20 -12 40 0t40 0t40 0" fill="none" stroke="#925736" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M379 215q20 -12 40 0t40 0t40 0" fill="none" stroke="#925736" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M379 221q20 -12 40 0t40 0t40 0" fill="none" stroke="#925736" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

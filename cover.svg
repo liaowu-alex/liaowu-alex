@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="282" viewBox="0 0 1120 282" role="img" aria-labelledby="title">
-<title id="title">Alex · 了无 — AI Products &amp; Creative Tools</title>
+<title id="title">Alex | AI products and creative tools</title>
 <defs>
 <pattern id="grid" x="8" y="17" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#d7e4db" opacity=".22"/></pattern>
 <linearGradient id="ice" x2="100%" y2="100%"><stop stop-color="#dffbdc"/><stop offset=".53" stop-color="#8ec2b4"/><stop offset="1" stop-color="#4d9188"/></linearGradient>
@@ -63,10 +63,9 @@
 <rect transform="translate(1048 115.34) rotate(36.67)" x="-45.5" y="-72.5" width="91" height="145" rx="6" stroke="url(#leaf)"/>
 </g>
 <g font-family="Helvetica Neue,Arial,Helvetica,sans-serif">
-<circle cx="68" cy="52" r="5" fill="#d4ff60"/><text x="85" y="57" fill="#d4ff60" font-size="14" font-weight="700" letter-spacing="2.2">LIAOWU</text>
-<text x="56" y="162" fill="#f3f5ee" font-size="116" font-weight="700" letter-spacing="-4" textLength="229" lengthAdjust="spacingAndGlyphs">Alex</text>
-<path d="M324 87 L306 158" stroke="#666e68" stroke-width="1.5"/>
-<g fill="none" stroke="#f3f5ee" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="square"><path d="M348 116 H380 L365 129 V152 Q365 156 356 154"/><path d="M399 116 H430 M395 129 H434 M413 116 Q412 144 395 155 M416 129 V150 Q416 154 420 154 H430 Q434 154 434 146"/></g>
-<text x="61" y="220" fill="#c8ceca" font-size="22" letter-spacing=".5">AI Products</text><circle cx="205" cy="213" r="2.7" fill="#d4ff60"/><text x="225" y="220" fill="#c8ceca" font-size="22" letter-spacing=".5">Creative Tools</text>
+<circle cx="68" cy="52" r="5" fill="#d4ff60"/><text x="85" y="57" fill="#d4ff60" font-size="14" font-weight="700" letter-spacing="2.2">LIAOWU-ALEX</text>
+<text x="56" y="171" fill="#f3f5ee" font-size="126" font-weight="700" letter-spacing="-4" textLength="256" lengthAdjust="spacingAndGlyphs">Alex</text>
+<text x="61" y="220" fill="#c8ceca" font-size="22" letter-spacing=".5">AI products</text><circle cx="205" cy="213" r="2.7" fill="#d4ff60"/><text x="225" y="220" fill="#c8ceca" font-size="22" letter-spacing=".5">Creative tools</text>
+<circle cx="336" cy="160" r="11" fill="#d4ff60"/>
 </g>
 </svg>

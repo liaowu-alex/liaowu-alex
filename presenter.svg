@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="248" viewBox="0 0 528 248" role="img" aria-labelledby="title desc">
+<title id="title">IP Presenter</title>
+<desc id="desc">A bookmark in a voice waveform.</desc>
+<rect x="0" y="0" width="528" height="248" rx="12" fill="#183a6d" stroke="none" stroke-width="1" />
+<text x="29" y="42" font-size="15" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#b1d0ff" text-anchor="start" >02   /   LIVE Q&amp;A</text>
+<text x="26" y="126" font-size="43" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1.5" fill="#f3f9ff" text-anchor="start" >IP Presenter</text>
+<text x="30" y="169" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#d6eafa" text-anchor="start" >Pause for questions.</text>
+<text x="30" y="198" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#d6eafa" text-anchor="start" >Resume on cue.</text>
+<rect x="297.0" y="111.9" width="4.3" height="22.3" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="304.6" y="102.7" width="4.3" height="40.6" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="312.3" y="91.1" width="4.3" height="63.9" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="319.9" y="90.7" width="4.3" height="64.6" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="327.5" y="102.0" width="4.3" height="42.1" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="335.1" y="107.4" width="4.3" height="31.2" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="342.8" y="101.1" width="4.3" height="43.9" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="350.4" y="96.6" width="4.3" height="52.8" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="358.0" y="101.1" width="4.3" height="43.8" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="365.7" y="108.5" width="4.3" height="29.0" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="373.3" y="112.1" width="4.3" height="21.7" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="380.9" y="106.2" width="4.3" height="33.5" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="388.6" y="91.8" width="4.3" height="62.5" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="396.2" y="84.4" width="4.3" height="77.2" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="403.8" y="94.2" width="4.3" height="57.6" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="411.4" y="107.1" width="4.3" height="31.7" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="419.1" y="108.4" width="4.3" height="29.3" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="426.7" y="103.2" width="4.3" height="39.7" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="434.3" y="101.1" width="4.3" height="43.8" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="442.0" y="103.5" width="4.3" height="38.9" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="449.6" y="108.6" width="4.3" height="28.8" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="457.2" y="108.8" width="4.3" height="28.4" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="464.9" y="97.1" width="4.3" height="51.8" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="472.5" y="84.6" width="4.3" height="76.9" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="480.1" y="88.4" width="4.3" height="69.2" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="487.7" y="103.3" width="4.3" height="39.5" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<rect x="495.4" y="111.4" width="4.3" height="23.2" rx="4" fill="#a3caff" stroke="none" stroke-width="1" />
+<path d="M290 188L497 188" fill="none" stroke="#bdd5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="401" cy="188" r="5" fill="#e2ff9b"/>
+<path d="M401 48L401 201" fill="none" stroke="#e2ff9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 45H426V78L413 68L401 78Z" fill="#e2ff9b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
