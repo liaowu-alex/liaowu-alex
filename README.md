@@ -29,6 +29,19 @@ I believe AI should adapt to the way people think, create, and change their mind
   </tr>
 </table>
 
+## 🧰 Tools I Use
+
+![Claude Code](./assets/tools/claude-code.svg)
+![Codex](./assets/tools/codex.svg)
+![ComfyUI](./assets/tools/comfyui.svg)
+![Figma](./assets/tools/figma.svg)
+![Python](./assets/tools/python.svg)
+![FastAPI](./assets/tools/fastapi.svg)
+![TypeScript](./assets/tools/typescript.svg)
+![React](./assets/tools/react.svg)
+![Docker](./assets/tools/docker.svg)
+![Cloudflare](./assets/tools/cloudflare.svg)
+
 ## ComfyUI tools
 
 | Project | What you can do |

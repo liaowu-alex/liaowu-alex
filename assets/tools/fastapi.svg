@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FastAPI" width="74" height="22" viewBox="0 0 74 22">
+  <title>FastAPI</title>
+  <rect width="74" height="22" fill="#008678"/>
+  <path fill="#fff" transform="translate(6 4) scale(.583333)" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/>
+  <text x="25" y="15.2" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="11.5">FastAPI</text>
+</svg>
