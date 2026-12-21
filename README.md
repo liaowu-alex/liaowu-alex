@@ -31,16 +31,16 @@ I believe AI should adapt to the way people think, create, and change their mind
 
 ## 🧰 Tools I Use
 
-![Claude Code](./assets/tools/claude-code.svg)
-![Codex](./assets/tools/codex.svg)
-![ComfyUI](./assets/tools/comfyui.svg)
-![Figma](./assets/tools/figma.svg)
-![Python](./assets/tools/python.svg)
-![FastAPI](./assets/tools/fastapi.svg)
-![TypeScript](./assets/tools/typescript.svg)
-![React](./assets/tools/react.svg)
-![Docker](./assets/tools/docker.svg)
-![Cloudflare](./assets/tools/cloudflare.svg)
+![Claude Code](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/claude-code.svg)
+![Codex](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/codex.svg)
+![ComfyUI](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/comfyui.svg)
+![Figma](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/figma.svg)
+![Python](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/python.svg)
+![FastAPI](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/fastapi.svg)
+![TypeScript](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/typescript.svg)
+![React](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/react.svg)
+![Docker](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/docker.svg)
+![Cloudflare](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/cloudflare.svg)
 
 ## ComfyUI tools
 
