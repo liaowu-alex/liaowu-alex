@@ -40,7 +40,6 @@ I believe AI should adapt to the way people think, create, and change their mind
 ![Figma](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/figma.svg)
 ![TypeScript](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/typescript.svg)
 ![React](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/react.svg)
-![Cloudflare](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/cloudflare.svg)
 
 ## ComfyUI tools
 
