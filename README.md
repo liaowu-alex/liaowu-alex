@@ -4,6 +4,8 @@ I’m **Alex**, a designer turned AI product manager and independent developer. 
 
 I’m interested in what happens when someone changes their mind mid-task. Can a writer try a different ending without losing a draft? Can a presenter take a question without losing their place?
 
+**Join us on Discord** · [#talewick](https://discord.gg/ce2GZhk2EH) · [#ip-presenter](https://discord.gg/6TPKEReJzC) · [#comfyui](https://discord.gg/p4U8vnY5ET)
+
 ## Featured projects
 
 | [![Talewick, a letter and a postmark](./talewick.svg)](https://github.com/liaowu-alex/talewick-community) | [![IP Presenter, an audio waveform and a bookmark](./presenter.svg)](https://github.com/liaowu-alex/ip-presenter) |
@@ -25,4 +27,4 @@ I’m interested in what happens when someone changes their mind mid-task. Can a
 
 What slowed you down in your last project? Open an issue on the relevant repository with a small example. I’d love to see what you were trying to make.
 
-<!-- Add a verified personal site, X profile, community and team links here. -->
+<!-- Add a verified personal site, X profile and team links here. -->
