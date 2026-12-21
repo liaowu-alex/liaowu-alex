@@ -4,6 +4,14 @@
 
 I believe AI should adapt to the way people think, create, and change their minds. My goal is to give people the freedom to explore while keeping them in control.
 
+## Our Team
+
+<p>
+  <a href="https://github.com/AlexsStudio"><img src="https://avatars.githubusercontent.com/u/371821944?s=64&amp;v=4" width="32" height="32" align="middle" alt="Alex’s Studio" /></a>&nbsp; <strong><a href="https://github.com/AlexsStudio">Alex’s Studio</a></strong>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/liaowu-alex"><img src="https://avatars.githubusercontent.com/u/215099657?v=4" width="32" height="32" align="middle" alt="Alex" /></a>&nbsp; <a href="https://github.com/liaowu-alex">Alex</a>
+</p>
+
 ## Featured projects
 
 <table>
@@ -34,4 +42,4 @@ I believe AI should adapt to the way people think, create, and change their mind
 
 What slowed you down in your last project? Open an issue on the relevant repository with a small example. I’d love to see what you were trying to make.
 
-<!-- Add a verified personal site, X profile and team links here. -->
+<!-- Add a verified personal site and X profile here. -->
