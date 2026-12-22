@@ -29,6 +29,12 @@ I believe AI should adapt to the way people think, create, and change their mind
   </tr>
 </table>
 
+## [AI PM Skills](https://github.com/liaowu-alex/ai-pm-skills)
+
+Eight Codex skills to choose models, estimate costs, write versioned PRDs and test AI features.
+
+[What if the author edits mid-rewrite?](https://github.com/liaowu-alex/ai-pm-skills/blob/main/cases/fictionwick.md) · [Where should a talk resume after two questions?](https://github.com/liaowu-alex/ai-pm-skills/blob/main/cases/pausewick.md)
+
 ## 🧰 Tools I Use
 
 ![Claude Code](https://cdn.jsdelivr.net/gh/liaowu-alex/liaowu-alex@3a7aa48f8a2cc6504c9eb5ea570149e4fbe2b884/assets/tools/claude-code.svg)
