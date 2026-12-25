@@ -60,6 +60,4 @@ Eight Codex skills to choose models, estimate costs, write versioned PRDs and te
 
 What slowed you down in your last project? Open an issue on the relevant repository with a small example. I’d love to see what you were trying to make.
 
-🌐 **Personal website** · [alex-build.top](https://alex-build.top/)
-
 <!-- Add a verified X profile here. -->
