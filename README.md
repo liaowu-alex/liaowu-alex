@@ -8,8 +8,8 @@ I believe AI should adapt to the way people think, create, and change their mind
 
 <table>
   <tr><th colspan="2" align="left">Featured projects</th></tr>
-  <tr><td width="25%"><a href="https://github.com/liaowu-alex/weftwick">Weftwick</a></td><td>Turn meeting notes into requirements, review model errors and share approved skills across teams.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/pitchwick">Pitchwick</a></td><td>Adapt one product listing for different markets with localized ad copy and four-shot storyboards.</td></tr>
+  <tr><td width="25%"><a href="https://github.com/liaowu-alex/weftwick">Weftwick</a></td><td>Turn meeting notes into requirements, test models and share approved AI skills.</td></tr>
+  <tr><td><a href="https://github.com/liaowu-alex/pitchwick">Pitchwick</a></td><td>Turn a product listing into localized ad copy and a four-shot storyboard.</td></tr>
   <tr><td><a href="https://github.com/liaowu-alex/Fictionwick">Fictionwick</a></td><td>Draft a scene with AI, compare edits line by line and choose what stays in the story.</td></tr>
   <tr><td><a href="https://github.com/liaowu-alex/ip-presenter">Pausewick</a></td><td>Pair a script with slides and pick up where you left off after a live question.</td></tr>
   <tr><td><a href="https://github.com/liaowu-alex/gridpilot">GridPilot</a></td><td>Schedule jobs across shared servers and check the output of each tool.</td></tr>
@@ -22,7 +22,7 @@ I believe AI should adapt to the way people think, create, and change their mind
   <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects">Subtitle Effects</a></td><td>Animate captions word by word or line by line using the CPU.</td></tr>
   <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders">Auto Crop Borders</a></td><td>Trim black borders and keep a mask of the cropped area.</td></tr>
   <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-VideoUpscaleHandFix">Video Upscale Hand Fix</a></td><td>Enhance small, blurry hands in dance footage before extracting hand poses.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-MiniMaxH3-SafeSageAttention">MiniMax H3 Safe SageAttention</a></td><td>Guard against gray frames at the end of long MiniMax H3 upscales on SM89 GPUs.</td></tr>
+  <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-MiniMaxH3-SafeSageAttention">H3 Safe SageAttention</a></td><td>Guard against gray frames at the end of long MiniMax H3 upscales on SM89 GPUs.</td></tr>
   <tr><th colspan="2" align="left">Other repositories</th></tr>
   <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-KJNodes">KJNodes</a></td><td>A fork of <a href="https://github.com/kijai/ComfyUI-KJNodes">kijai’s ComfyUI nodes</a> for image and video workflows.</td></tr>
   <tr><td><a href="https://github.com/liaowu-alex/liaowu-alex">Profile</a></td><td>The README, banner and tool badges for this page.</td></tr>
