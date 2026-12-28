@@ -4,31 +4,48 @@
 
 I believe AI should adapt to the way people think, create, and change their minds. My goal is to give people the freedom to explore while keeping them in control.
 
-## Projects
+## Live products
 
-<table>
-  <tr><th colspan="2" align="left">Featured projects</th></tr>
-  <tr><td width="25%"><a href="https://github.com/liaowu-alex/weftwick">Weftwick</a></td><td>Turn meeting notes into requirements, test models and share approved AI skills.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/pitchwick">Pitchwick</a></td><td>Turn a product listing into localized ad copy and a four-shot storyboard.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/Fictionwick">Fictionwick</a></td><td>Draft a scene with AI, compare edits line by line and choose what stays in the story.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ip-presenter">Pausewick</a></td><td>Pair a script with slides and pick up where you left off after a live question.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/gridpilot">GridPilot</a></td><td>Schedule jobs across shared servers and check the output of each tool.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/zimage-lab">Z-Image Lab</a></td><td>Compare image quality and generation time on the RTX 4090D and 5090.</td></tr>
-  <tr><th colspan="2" align="left">Creative tools &amp; guides</th></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/reellix-studio">Reellix Studio</a></td><td>Cut three ads from the same product photos, compare them in sync and export an MP4.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ai-pm-skills">AI PM Skills</a></td><td>Use eight skills to select models, estimate costs, track PRD revisions and test agents.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/claude-stable-usage-guide">Claude Setup Guide</a></td><td>A Chinese guide to account setup, remote development and troubleshooting.</td></tr>
-  <tr><th colspan="2" align="left">ComfyUI nodes</th></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects">Subtitle Effects</a></td><td>Animate captions word by word or line by line using the CPU.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders">Auto Crop Borders</a></td><td>Trim black borders and keep a mask of the cropped area.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-VideoUpscaleHandFix">Video Upscale Hand Fix</a></td><td>Enhance small, blurry hands in dance footage before extracting hand poses.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-MiniMaxH3-SafeSageAttention">H3 Safe SageAttention</a></td><td>Guard against gray frames at the end of long MiniMax H3 upscales on SM89 GPUs.</td></tr>
-  <tr><th colspan="2" align="left">Other repositories</th></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/ComfyUI-KJNodes">KJNodes</a></td><td>A fork of <a href="https://github.com/kijai/ComfyUI-KJNodes">kijai’s ComfyUI nodes</a> for image and video workflows.</td></tr>
-  <tr><td><a href="https://github.com/liaowu-alex/liaowu-alex">Profile</a></td><td>The README, banner and tool badges for this page.</td></tr>
-</table>
+### <img src="https://cdn.jsdelivr.net/gh/liaowu-alex/Fictionwick@a435ebcbbb848ece9cd579aa5044efb39c925c19/modules/product/fictionwick-web/src/assets/screen/swallow.png" width="28" height="28" align="middle" alt=""> &nbsp;Fictionwick
 
-**AI PM case studies** &nbsp; [What if a writer edits during a rewrite?](https://github.com/liaowu-alex/ai-pm-skills/blob/main/cases/fictionwick.md) · [Where should a talk resume after two questions?](https://github.com/liaowu-alex/ai-pm-skills/blob/main/cases/pausewick.md)
+Explore a different take on a scene with AI. Compare the two drafts line by line and keep the parts that sound like you.
+
+**[fictionwick.com ↗](https://fictionwick.com/)** &nbsp; · &nbsp; [Source code](https://github.com/liaowu-alex/Fictionwick)
+
+### <img src="https://cdn.jsdelivr.net/gh/liaowu-alex/ip-presenter@4eded35c5cdd4e49d8dcadc477077538ded9db8d/frontend/site/brand/page/mascot.svg" width="28" height="28" align="middle" alt=""> &nbsp;Pausewick
+
+Pair each slide with a passage from your script so you can pick up where you left off after a question.
+
+**[pausewick.com ↗](https://pausewick.com/)** &nbsp; · &nbsp; [Source code](https://github.com/liaowu-alex/ip-presenter)
+
+## Projects & guides
+
+### AI workspaces & infrastructure
+
+- **[Weftwick](https://github.com/liaowu-alex/weftwick)** · Turn meeting notes into requirements and review model results across teams.
+- **[Pitchwick](https://github.com/liaowu-alex/pitchwick)** · Turn one listing into ad copy and storyboards for different markets.
+- **[GridPilot](https://github.com/liaowu-alex/gridpilot)** · Schedule jobs across shared servers and review the results of each run.
+- **[Z-Image Lab](https://github.com/liaowu-alex/zimage-lab)** · Compare image quality and generation time on the RTX 4090D and 5090.
+
+### Creative tools & guides
+
+- **[Reellix Studio](https://github.com/liaowu-alex/reellix-studio)** · Cut three ads from the same photos and play them side by side.
+- **[AI PM Skills](https://github.com/liaowu-alex/ai-pm-skills)** · Eight skills for model selection, cost estimates, PRD revisions and evaluation.
+- **[Claude Setup Guide](https://github.com/liaowu-alex/claude-stable-usage-guide)** · A Chinese guide to remote development and troubleshooting.
+
+<sub>AI PM case studies &nbsp; · &nbsp; <a href="https://github.com/liaowu-alex/ai-pm-skills/blob/main/cases/fictionwick.md">Editing during a rewrite</a> &nbsp; · &nbsp; <a href="https://github.com/liaowu-alex/ai-pm-skills/blob/main/cases/pausewick.md">Resuming a talk after two questions</a></sub>
+
+### ComfyUI nodes
+
+- **[Subtitle Effects](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects)** · Animate captions word by word or line by line on the CPU.
+- **[Auto Crop Borders](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders)** · Remove black borders and keep a mask of the cropped area.
+- **[Video Upscale Hand Fix](https://github.com/liaowu-alex/ComfyUI-VideoUpscaleHandFix)** · Enhance blurry hands in dance footage before extracting poses.
+- **[H3 Safe SageAttention](https://github.com/liaowu-alex/ComfyUI-MiniMaxH3-SafeSageAttention)** · Guard against gray frames in long MiniMax H3 upscales on SM89 GPUs.
+
+### Other repositories
+
+- **[KJNodes](https://github.com/liaowu-alex/ComfyUI-KJNodes)** · A fork of [kijai’s ComfyUI nodes](https://github.com/kijai/ComfyUI-KJNodes) for image and video workflows.
+- **[Profile](https://github.com/liaowu-alex/liaowu-alex)** · The banner, tool badges and source for this page.
 
 ## Our Team
 
